@@ -1,0 +1,2 @@
+# Avencrest Hotel Group — founding profile v1.0
+A fictional hospitality enterprise exploring an Asia-Pacific portfolio. Its initial illustrative property is Avencrest Grand Brisbane (AHG-BNE), a proposed 120-room city hotel. The group has four proposed brands: Grand (luxury city), Urban (business and leisure), Retreats (destination resorts), Residences (extended stay). Future properties, management roles and history are open for community development. All data and scenarios are invented; no real hotel is represented.

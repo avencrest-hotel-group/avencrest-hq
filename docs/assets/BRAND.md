@@ -1,0 +1,2 @@
+# Avencrest visual identity
+Forest green #193B36, heritage gold #D3BE8E, linen #F5F3EE, sage #528574, charcoal #303633. Website uses Georgia and system sans-serif fonts to avoid external dependencies. The horizontal SVG logo is an adapted vector interpretation of the earlier generated mountain identity. The resort JPEG is cropped from the generated brand board and is illustrative, not a real property. The original board is included for reference. No font files are distributed. Trademark clearance has not been performed.

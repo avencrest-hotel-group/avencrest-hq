@@ -1,0 +1,2 @@
+# Synthetic data v1.0
+All files were created for this fictional case; no real source records. `property_id` joins the property master to POS and folios. `transaction_id` joins to `external_reference`. Amounts are AUD; room numbers are labels, not inventory counts. POS status Sent means attempted transmission, not acknowledgement. Logs are a fictional excerpt from one evening. No guest or reservation data is needed for this case. Do not treat these tiny samples as operational statistics.

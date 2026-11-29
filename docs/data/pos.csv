@@ -1,0 +1,6 @@
+transaction_id,property_id,room,amount_aud,status
+TP-1001,AHG-BNE,402,125.5,Sent
+TP-1002,AHG-BNE,507,86,Sent
+TP-1003,AHG-BNE,318,210.75,Sent
+TP-1004,AHG-BNE,602,48.5,Sent
+TP-1005,AHG-BNE,402,92,Sent
