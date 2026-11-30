@@ -33,7 +33,7 @@ This repository holds the public website, served by GitHub Pages from the `docs/
 | `docs/corporate/` | The fictional company's founding profile |
 | `docs/data/` | Small synthetic datasets and a data dictionary |
 
-It is a plain static site with no build step, backend, tracking or stored credentials. The only external request is for the Playfair Display font from Google Fonts.
+It is a plain static site with no build step, backend, tracking, stored credentials or external requests. The Manrope font is hosted in `docs/assets/fonts/` under the SIL Open Font License.
 
 ## How to get involved
 
