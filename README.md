@@ -41,6 +41,10 @@ If someone shared this site with you, the best place to start is a conversation 
 
 Collaboration happens in a separate, private, invitation-only workspace. Links to it from the website will ask you to sign in, and work only for invited members.
 
-## Licence
+## Copyright
 
-See [`LICENSE`](LICENSE) for the terms that apply to this repository. The imagery and branding were generated with AI assistance and do not depict a real property or brand.
+© 2026 Ian van Kretschmar. All rights reserved.
+
+You are welcome to view this site and repository. No licence is granted to copy, modify or reuse its content, branding or imagery.
+
+The imagery and branding were generated with AI assistance and do not depict a real property or brand.
