@@ -1,2 +1,0 @@
-# Fictional technology landscape v1.0
-StayCore: PMS (reservations, room inventory, folios). TablePoint: POS (restaurant checks). LedgerOne: finance. ConnectHub: integration middleware. GuestVoice: CRM. Insight BI: analytics. ServiceDesk: support. None is a functioning product. Use the sample data and documentation to explore requirements and investigations. Systems may evolve through reviewed contributions.
